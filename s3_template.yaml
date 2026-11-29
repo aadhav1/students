@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: 2010-09-09
+
+Description: To create a simple aws s3 bucket.
+
+Resources:
+  MyBucket:
+   Type: AWS::S3::Bucket
+   Properties:
+     BucketName: my-student-demo-bucket
+     VersioningConfiguration:
+       Status: Enabled
